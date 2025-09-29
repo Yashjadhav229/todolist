@@ -1,0 +1,79 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #74ebd5 0%, #ACB6E5 100%);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.container {
+  background: #fff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+  width: 100%;
+  max-width: 550px;
+}
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+input, textarea, select, button {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+button {
+  background: #007bff;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+  border: none;
+}
+button:hover {
+  background: #0056b3;
+}
+.task-list {
+  margin-top: 20px;
+}
+.task {
+  background: #fdfdfd;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+.task-header {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin-bottom: 5px;
+}
+.task-actions button {
+  margin-left: 5px;
+  background: #28a745;
+}
+.task-actions button.delete {
+  background: #dc3545;
+}
+.task-actions button:hover {
+  opacity: 0.9;
+}
+.filters {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px 0;
+}
+.filters select {
+  width: 48%;
+}
